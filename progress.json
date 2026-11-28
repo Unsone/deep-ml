@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T04:54:42.469Z",
+  "generated_at": "2026-11-28T14:13:29.790Z",
   "items": {
     "problem:105": {
       "kind": "problem",
@@ -506,6 +506,19 @@
       "last_pushed_at": "2026-11-16T04:54:45.389Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:209": {
+      "kind": "problem",
+      "id": "209",
+      "title": "GSPO: Group Sequence Policy Optimization",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/209",
+      "path": "problems/0209-gspo-group-sequence-policy-optimization",
+      "first_solved_at": "2026-11-28T14:13:28.474Z",
+      "last_pushed_at": "2026-11-28T14:13:28.474Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
