@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:13:29.790Z",
+  "generated_at": "2026-12-07T19:08:18.424Z",
   "items": {
     "problem:105": {
       "kind": "problem",
@@ -519,6 +519,19 @@
       "last_pushed_at": "2026-11-28T14:13:28.474Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:967": {
+      "kind": "problem",
+      "id": "967",
+      "title": "Triton: Write a Constant to Every Element",
+      "difficulty": "easy",
+      "category": "Triton",
+      "url": "https://www.deep-ml.com/problems/967",
+      "path": "problems/0967-triton-write-a-constant-to-every-element",
+      "first_solved_at": "2026-12-07T19:08:12.896Z",
+      "last_pushed_at": "2026-12-07T19:08:12.896Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }

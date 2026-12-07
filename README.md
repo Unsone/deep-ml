@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 33 problems · 1 labs · 7 math
+**42** solved · 34 problems · 1 labs · 7 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-10-10 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Reparameterization Trick and the VAE Prior KL](https://www.deep-ml.com/problems/1384) | easy | 2026-10-13 | [solution](problems/1384-reparameterization-trick-and-the-vae-prior-kl) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-10-23 | [solution](problems/0024-single-neuron) |
+| [Triton: Write a Constant to Every Element](https://www.deep-ml.com/problems/967) | easy | 2026-12-07 | [solution](problems/0967-triton-write-a-constant-to-every-element) |
 | [Adam Optimizer](https://www.deep-ml.com/problems/87) | medium | 2026-10-17 | [solution](problems/0087-adam-optimizer) |
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-10-23 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-10-21 | [solution](problems/1531-encoder-decoder-cross-attention) |
